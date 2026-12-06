@@ -53,3 +53,7 @@ Bu proje MIT Lisansı altında lisanslanmıştır. Detaylar için `LICENSE` dosy
 <div align="center">
   <sub>Mühendislik ve yazılım tutkusuyla ❤️ hazırlanmıştır.</sub>
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
